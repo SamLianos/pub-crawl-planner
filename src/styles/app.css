@@ -7,6 +7,9 @@
   --body:"Archivo",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
 }
 *{box-sizing:border-box}
+/* Components below set their own display (grid, flex), which would otherwise beat
+   the browser's built-in rule for the hidden attribute and leave them showing. */
+[hidden]{display:none!important}
 html,body{height:100%}
 body{margin:0;background:var(--ink);color:var(--bone);font-family:var(--body);
   font-size:15px;line-height:1.45;-webkit-font-smoothing:antialiased;overscroll-behavior:none}
